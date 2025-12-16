@@ -1,0 +1,60 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+   background-image: url(https://static.vecteezy.com/system/resources/previews/021/900/082/large_2x/random-number-gradient-pastel-math-background-vector.jpg);
+     background-size: cover;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background:aliceblue;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    display: inline-block; 
+    min-width: 200px;
+}
+input{
+    padding: 10px;
+  width: 80%;
+   border-radius: 7px;
+   font-size: 17px;
+   border: 1px solid rgb(29, 165, 135);
+}
+#generate{
+ padding: 12px 25px;
+ border-radius: 7px;
+ border: none;
+font-size: 16px;
+font-weight: bold;
+background-color: rgb(29, 165, 135);
+color: aliceblue;
+}
+#generate:hover {
+  background:rgb(17, 129, 105);
+}
+
+h1{
+    color:rgb(16, 130, 105);
+  margin-bottom: 15px;
+  font-size: 30px;
+}
+#table-result{
+  margin-top: 30px;
+  font-size: 15px;
+color: rgb(16, 141, 114);
+} 
+td {
+  padding: 17px 10px;
+  border-bottom: 1px solid rgb(160, 244, 226);
+}
+
